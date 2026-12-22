@@ -1,0 +1,7 @@
+Step,Material,Quantity used (kg),Waste (kg),Rate (Rs/kg),Emission factor (kgCO2e/kg),Root cause (5 Whys)
+Material storage,Cement,1000,15,8.0,0.91,"Bags stored on wet floor, no cover"
+Mortar mixing,Cement mortar 1:4,4000,120,2.5,0.17,"No measuring box, mixed by guess"
+Transport to wall,Cement mortar 1:4,3880,60,2.5,0.17,"Leaking pans, long uneven path"
+Dashing / application,Cement mortar 1:4,3820,190,2.5,0.17,"Rebound, no drop sheet to reuse"
+Levelling,Cement mortar 1:4,3630,80,2.5,0.17,Extra thickness due to uneven wall
+Finishing,Cement mortar 1:4,3550,40,2.5,0.17,"Mortar set before use, batch too big"
